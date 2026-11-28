@@ -1,6 +1,7 @@
 # Secwexen Arsenal
 
 [![CI](https://github.com/secwexen/secwexen-arsenal/actions/workflows/ci.yml/badge.svg)](https://github.com/secwexen/secwexen-arsenal/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/secwexen/secwexen-arsenal)](https://github.com/secwexen/secwexen-arsenal/releases)
 [![License](https://img.shields.io/github/license/secwexen/secwexen-arsenal)](https://github.com/secwexen/secwexen-arsenal/blob/main/LICENSE)
 
 ## About
