@@ -10,6 +10,7 @@ This document explains the internal architecture, module layout, design principl
 │   .gitattributes
 │   .gitignore
 │   .pre-commit-config.yaml
+│   CHANGELOG.md
 │   DISCLAIMER.md
 │   LICENSE
 │   Makefile
