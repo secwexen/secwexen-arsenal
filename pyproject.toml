@@ -4,6 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "secwexen-arsenal"
+version = "1.0.1"
 description = "Secwexen Arsenal is a personal cybersecurity toolkit featuring defensive security tools built with Python, Bash, and PowerShell."
 readme = "README.md"
 requires-python = ">=3.13"
