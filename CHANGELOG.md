@@ -8,7 +8,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## Added
 
-- Initial stable release of Secwexen Arsenal.
 - Defensive security and system monitoring tools.
 - OSINT utilities.
 - Bash and PowerShell automation scripts.
