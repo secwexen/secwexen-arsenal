@@ -1,4 +1,4 @@
-# Secwexen Arsenal Documentation README
+# Secwexen Arsenal Documentation
 
 Complete guide to Secwexen Arsenal documentation, resources, and learning materials.
 
