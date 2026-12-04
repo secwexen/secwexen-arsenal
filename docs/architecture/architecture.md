@@ -74,13 +74,19 @@ This document explains the internal architecture, module layout, design principl
 │           test_utils.py
 │           
 ├───tools
+│   │   __init__.py
+│   │           
 │   ├───analysis
+│   │   │   __init__.py
+│   │   │       
 │   │   └───python
 │   │           __init__.py
 │   │           log_analyzer.py
 │   │           file_analyzer.py
 │   │           
 │   ├───automation
+│   │   │   __init__.py
+│   │   │       
 │   │   ├───bash
 │   │   │       auto_backup.sh
 │   │   │       cleanup.sh
@@ -92,6 +98,8 @@ This document explains the internal architecture, module layout, design principl
 │   │           Sync-Drives.ps1
 │   │           
 │   ├───defensive
+│   │   │   __init__.py
+│   │   │       
 │   │   ├───bash
 │   │   │       backup_watch.sh
 │   │   │       check_integrity.sh
@@ -103,12 +111,16 @@ This document explains the internal architecture, module layout, design principl
 │   │   │       Monitor-Processes.ps1
 │   │   │       
 │   │   └───python
+│   │           __init__.py
 │   │           firewall_watcher.py
 │   │           log_monitor.py
 │   │           malware_scanner.py
 │   │           
 │   └───osint
+│       │   __init__.py
+│       │       
 │       └───python
+│               __init__.py
 │               email_harvester.py
 │               subdomain_finder.py
 │               username_lookup.py
