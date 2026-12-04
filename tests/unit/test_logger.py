@@ -1,5 +1,7 @@
 """Tests for the Secwexen Arsenal logging utilities."""
 
+from collections.abc import Callable
+
 import pytest
 
 from utils.logger import (
@@ -19,10 +21,10 @@ from utils.logger import (
     ],
 )
 def test_log_functions_write_to_file_and_console(
-    log_function,
-    level,
-    capsys,
-):
+    log_function: Callable[[str], None],
+    level: str,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
     """Test that logging functions write to console and log file."""
     message = f"Test {level} message"
 
@@ -41,12 +43,12 @@ def test_log_functions_write_to_file_and_console(
     assert message in log_content
 
 
-def test_log_directory_exists():
+def test_log_directory_exists() -> None:
     """Test that the log directory exists."""
     assert LOG_FILE.parent.exists()
     assert LOG_FILE.parent.is_dir()
 
 
-def test_log_file_path():
+def test_log_file_path() -> None:
     """Test that the configured log file has the expected name."""
     assert LOG_FILE.name == "secwexen_arsenal.log"
