@@ -9,9 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 ## Added
 
 - Defensive security and system monitoring tools.
-- OSINT utilities.
+- OSINT utilities for information gathering.
+- Security analysis and file analysis tools.
 - Bash and PowerShell automation scripts.
 - Python-based security utilities.
-- CLI interface and core modules.
-- Documentation and demo scripts.
-- Automated testing and GitHub Actions workflows.
+- CLI interface and shared utility modules.
+- Centralized logging and error handling.
+- Documentation and demonstration scripts.
