@@ -1,15 +1,16 @@
 # === Python ===
-# Byte‑compiled / optimized / DLL files
 __pycache__/
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 *.py[cod]
 *.pyd
 *.pyo
 
-# Environments
+# === Environments ===
 .env
-.envrc
+.env.*
+!.env.example
 .venv/
 env/
 venv/
@@ -17,73 +18,58 @@ ENV/
 env.bak/
 venv.bak/
 
-# Pytest / coverage
+# === Pytest / Coverage ===
 .coverage
-htmlcov/
 .coverage.*
+htmlcov/
 
-# Python build / packaging
+# === Python Build / Packaging ===
 build/
 dist/
 *.egg-info/
 .eggs/
-
-# pip cache
-pip‑cache/
+pip-cache/
 *.whl
 
-# VS Code Python settings
+# === IDE / Editors ===
 .vscode/
+.idea/
+*.iml
+out/
 
-# Jupyter Notebook checkpoint files
+# === Jupyter ===
 .ipynb_checkpoints/
 
-# Tox virtual environments for testing
+# === Tox ===
 .tox/
 
 # === PowerShell ===
-# PowerShell logs and temporary
 *.ps1xml
 *.psm1
 *.psd1
 *.pssc
-*.tmp
-*.log
-bin/
-*.dll
 
-# === Shell / Bash ===
-# Swap and backup files
+# === Temporary / Backup Files ===
+*.tmp
+*.temp
+*.bak
 *~
 *.swp
 *.swo
-*.bak
 
-# Shell script logs
+# === Logs ===
 *.log
+logs/
 
-# === Makefile ===
-# Make build artifacts
+# === Makefile / Build Artifacts ===
 *.o
 *.d
 *.a
 *.so
 *.out
+*.dll
+bin/
 
-# === General / OS / Editor ===
-# macOS
+# === Operating Systems ===
 .DS_Store
-
-# Windows thumbnail cache
 Thumbs.db
-
-# IDE / Editor
-*.iml
-.idea/
-.vscode/
-out/
-
-# Logs & temp
-*.log
-*.tmp
-*.temp
