@@ -70,9 +70,16 @@ This document explains the internal architecture, module layout, design principl
 │   │       
 │   └───unit
 │           test_core.py
+│           test_logger.py
 │           test_utils.py
 │           
 ├───tools
+│   ├───analysis
+│   │   └───python
+│   │           __init__.py
+│   │           log_analyzer.py
+│   │           file_analyzer.py
+│   │           
 │   ├───automation
 │   │   ├───bash
 │   │   │       auto_backup.sh
