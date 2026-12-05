@@ -14,5 +14,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - Bash and PowerShell automation scripts.
 - Python-based security utilities.
 - CLI interface and shared utility modules.
+- Centralized YAML configuration management.
 - Centralized logging and error handling.
 - Documentation and demonstration scripts.
