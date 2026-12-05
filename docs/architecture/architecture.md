@@ -34,6 +34,12 @@ This document explains the internal architecture, module layout, design principl
 │       cli.py
 │       __init__.py
 │       
+├───config
+│       config.yaml
+│       logging.yaml
+│       settings.py
+│       __init__.py
+│       
 ├───demo
 │       bash_demo.sh
 │       defensive_demo.py
@@ -64,6 +70,10 @@ This document explains the internal architecture, module layout, design principl
 │   │   
 │   ├───cli
 │   │       test_cli.py
+│   │       
+│   ├───config
+│   │       test_logging.py
+│   │       test_settings.py
 │   │       
 │   ├───tools
 │   │       test_tools.py
