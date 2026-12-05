@@ -11,6 +11,13 @@ Preferred method:
 
 - Open a [private GitHub Vulnerability Reporting](https://github.com/secwexen/secwexen-arsenal/security/advisories/new).
 
+## Legal Notice
+
+Unauthorized testing or exploitation may violate applicable laws and regulations. Ensure you have explicit permission before performing any security testing.
+
+Secwexen Arsenal, its authors assume no responsibility or liability for any misuse, damage, or legal consequences arising from the use of this software.
+Users are solely responsible for ensuring compliance with all applicable laws, regulations, and organizational policies.
+
 ## Acknowledgments
 
 Thank you to all security researchers who help improve the security of this project through responsible disclosure.
