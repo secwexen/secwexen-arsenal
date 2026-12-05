@@ -10,6 +10,7 @@ typer
 # === Environment & Config ===
 python-dotenv
 pydantic
+PyYAML>=6.0.2
 
 # === Parsing & Data Processing ===
 beautifulsoup4
