@@ -26,6 +26,7 @@ This document explains the internal architecture, module layout, design principl
 │   └───workflows
 │           ci.yml
 │           codeql.yml
+│           dependency-review.yml
 │           powershell.yml
 │           pylint.yml
 │           python-package.yml
