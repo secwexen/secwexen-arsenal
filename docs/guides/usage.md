@@ -1,6 +1,6 @@
 # Usage
 
-This guide explains how to use Secwexen Arsenal
+This document describes how to use Security Playbooks for defensive security, blue-team operations, OSINT, system monitoring, and security automation.
 
 ## Setup 
 
