@@ -22,4 +22,4 @@ Complete guide to Secwexen Arsenal documentation, resources, and learning materi
 
 ## Legal
 
-- [Ethics](legal/ethics.md) - Ethical principles and responsible use
+- [Ethics](legal/ETHICS.md) - Ethical principles and responsible use
