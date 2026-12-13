@@ -16,7 +16,7 @@ Secwexen Arsenal provides modular utilities for learning, research, and authoriz
 
 Cybersecurity requires more than individual scripts and isolated security tools. It requires a structured, adaptable, and reliable approach to security monitoring, threat analysis, intelligence gathering, and automation.
 
-**Secwexen Arsenal** is designed to bring these capabilities together in a modular, cross-platform cybersecurity toolkit built for defensive security, Blue Team operations, OSINT research, and security automation.
+Secwexen Arsenal is designed to bring these capabilities together in a modular, cross-platform cybersecurity toolkit built for defensive security, Blue Team operations, OSINT research, and security automation.
 
 Unlike collections of disconnected scripts, Secwexen Arsenal follows an organized architecture that brings Python, Bash, and PowerShell utilities into a unified environment. This makes security-related tasks easier to organize, execute, maintain, and extend.
 
