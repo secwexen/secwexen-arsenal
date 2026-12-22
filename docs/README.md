@@ -8,6 +8,11 @@ Complete guide to Secwexen Arsenal documentation, resources, and learning materi
 - [Installation](getting-started/installation.md) - Detailed installation instructions
 - [Getting Started Guide](getting-started/getting-started.md) - Complete onboarding guide
 
+## Product Documentation
+
+- [Overview](product/overview.md) - Project overview and purpose
+- [Features](product/features.md) - Complete feature list and descriptions
+
 ## Architecture & Design
 
 - [Architecture](architecture/architecture.md) - Project structure and organization
