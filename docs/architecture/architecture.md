@@ -58,10 +58,15 @@ This document explains the internal architecture, module layout, design principl
 │   │       quickstart.md
 │   │       
 │   ├───guides
+│   │       cli.md
 │   │       usage.md
 │   │       
 │   ├───legal
-│   │       ethics.md
+│   │       ETHICS.md
+│   │       
+│   ├───product
+│   │       features.md
+│   │       overview.md
 │   │       
 │   └───testing
 │           testing.md
