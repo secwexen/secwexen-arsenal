@@ -1,0 +1,57 @@
+manifest_version: "1.0"
+
+project:
+  name: "Secwexen Arsenal"
+  version: "1.0.0"
+  description: "Modular cybersecurity toolkit for defensive security, OSINT, and security automation."
+  author: "secwexen"
+  license: "MIT"
+  repository: "https://github.com/secwexen/secwexen-arsenal"
+
+environment:
+  python: ">=3.13"
+  powershell: ">=7.0"
+  bash: "required"
+
+platforms:
+  - linux
+  - windows
+  - macos
+
+modules:
+  - name: defensive
+    path: tools/defensive
+    description: "Defensive security and system monitoring."
+
+  - name: osint
+    path: tools/osint
+    description: "Intelligence utilities."
+
+  - name: analysis
+    path: tools/analysis
+    description: "Security and file analysis utilities."
+
+  - name: automation
+    path: tools/automation
+    description: "System and workflow automation."
+
+directories:
+  cli: cli/
+  config: config/
+  docs: docs/
+  tests: tests/
+  tools: tools/
+  utils: utils/
+
+configuration:
+  main: config/config.yaml
+  logging: config/logging.yaml
+
+testing:
+  framework: pytest
+  directory: tests/
+
+security:
+  authorized_use_only: true
+  responsible_disclosure: SECURITY.md
+  ethics_policy: docs/legal/ETHICS.md
