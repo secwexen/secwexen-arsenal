@@ -13,6 +13,7 @@ This document explains the internal architecture, module layout, design principl
 │   CHANGELOG.md
 │   DISCLAIMER.md
 │   LICENSE
+│   MANIFEST.yaml
 │   Makefile
 │   pyproject.toml
 │   README.md
