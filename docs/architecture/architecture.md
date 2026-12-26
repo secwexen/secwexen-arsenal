@@ -68,6 +68,7 @@ This document explains the internal architecture, module layout, design principl
 │   ├───product
 │   │       features.md
 │   │       overview.md
+│   │       what-is-secwexen-arsenal.md
 │   │       
 │   └───testing
 │           testing.md
